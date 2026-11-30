@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart IT Support System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Smart IT Support</h1>
+    <p>IT Support & Ticket Management System</p>
+  </header>
+
+  <main>
+    <section id="authSection" class="panel">
+      <h2>Welcome</h2>
+
+      <div id="registerForm">
+        <h3>Create Account</h3>
+        <input id="regName" placeholder="Full name">
+        <input id="regEmail" type="email" placeholder="Email">
+        <input id="regPassword" type="password" placeholder="Password (8+ characters)">
+        <button onclick="register()">Register</button>
+      </div>
+
+      <hr>
+
+      <div id="loginForm">
+        <h3>Login</h3>
+        <input id="loginEmail" type="email" placeholder="Email">
+        <input id="loginPassword" type="password" placeholder="Password">
+        <button onclick="login()">Login</button>
+      </div>
+    </section>
+
+    <section id="dashboard" class="panel" hidden>
+      <h2 id="welcome"></h2>
+      <button onclick="logout()">Logout</button>
+
+      <h3>Submit an IT Support Ticket</h3>
+      <input id="ticketTitle" placeholder="Ticket title">
+      <textarea id="ticketDescription" placeholder="Describe your problem"></textarea>
+
+      <select id="ticketPriority">
+        <option>Low</option>
+        <option selected>Medium</option>
+        <option>High</option>
+      </select>
+
+      <button onclick="submitTicket()">Submit Ticket</button>
+
+      <h3>My Tickets</h3>
+      <button onclick="loadTickets()">Refresh Tickets</button>
+      <div id="ticketList"></div>
+    </section>
+
+    <p id="message"></p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
